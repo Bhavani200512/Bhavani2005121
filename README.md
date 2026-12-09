@@ -27,6 +27,6 @@ Hi 👋, I'm Bhavani Mirthipati
 
 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link here.
+- LinkedIn:linkedin.com/in/bhavani-mirthipati
 
 ⭐ Thank you for visiting my profile!
